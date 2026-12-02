@@ -8,7 +8,7 @@
 #' @examples
 #' url_ameco("5/2025")
 
-url_ameco <- function(version = "11025") {
+url_ameco <- function(version = "11026") {
   ameco_url <- c(
     "52021" = "https://economy-finance.ec.europa.eu/document/download/17372dca-211c-42b6-9a1d-89559b985d23_en?filename=ameco_spring2021.zip",
     "112021" = "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco_autumn2021.zip",
@@ -20,7 +20,8 @@ url_ameco <- function(version = "11025") {
     "112024" = "https://economy-finance.ec.europa.eu/document/download/9c2630c3-6c25-456d-b484-6b05c202e8ce_en?filename=ameco0.zip",
     "52025" = "https://economy-finance.ec.europa.eu/document/download/b4b375e7-80a6-4581-b8fd-9c207790cd01_en?filename=ameco0.zip",
     "112025" = "https://economy-finance.ec.europa.eu/document/download/92bd1d5e-35e8-4a94-a8b1-8d919ced4cdb_en?filename=ameco-autumn2025.zip",
-    "52026" = "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip"
+    "52026" = "https://economy-finance.ec.europa.eu/document/download/d3ed1fcf-b29e-4d89-ae92-c7956592d355_en?filename=ameco-spring-2026.zip",
+    "112026" = "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip"
   )
   return(ameco_url[[version]])
 }

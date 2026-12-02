@@ -11,7 +11,7 @@
 #' @returns a tibble withn AMECO
 #' @export
 
-ameco <- function(version = "11/2025", reset = FALSE) {
+ameco <- function(version = "11/2026", reset = FALSE) {
   return(ameco_xx(version, reset)$data)
 }
 
